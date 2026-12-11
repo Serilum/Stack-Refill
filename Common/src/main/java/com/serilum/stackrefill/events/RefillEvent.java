@@ -1,6 +1,6 @@
 package com.serilum.stackrefill.events;
 
-import com.natamus.collective.functions.ItemFunctions;
+import com.serilum.collective.functions.ItemFunctions;
 import com.serilum.stackrefill.config.ConfigHandler;
 import com.serilum.stackrefill.data.PendingRefill;
 import com.serilum.stackrefill.util.Util;

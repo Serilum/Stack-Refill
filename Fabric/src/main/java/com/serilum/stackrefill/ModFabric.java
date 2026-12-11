@@ -1,9 +1,9 @@
 package com.serilum.stackrefill;
 
-import com.natamus.collective.check.RegisterMod;
-import com.natamus.collective.check.ShouldLoadCheck;
-import com.natamus.collective.fabric.callbacks.CollectiveBlockEvents;
-import com.natamus.collective.fabric.callbacks.CollectiveItemEvents;
+import com.serilum.collective.check.RegisterMod;
+import com.serilum.collective.check.ShouldLoadCheck;
+import com.serilum.collective.fabric.callbacks.CollectiveBlockEvents;
+import com.serilum.collective.fabric.callbacks.CollectiveItemEvents;
 import com.serilum.stackrefill.cmds.CommandStackRefill;
 import com.serilum.stackrefill.events.RefillEvent;
 import com.serilum.stackrefill.util.Reference;

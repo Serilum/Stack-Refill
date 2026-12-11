@@ -2,7 +2,7 @@ package com.serilum.stackrefill.cmds;
 
 import com.mojang.brigadier.CommandDispatcher;
 import com.mojang.brigadier.exceptions.CommandSyntaxException;
-import com.natamus.collective.functions.MessageFunctions;
+import com.serilum.collective.functions.MessageFunctions;
 import com.serilum.stackrefill.util.Reference;
 import com.serilum.stackrefill.util.Util;
 import net.minecraft.ChatFormatting;

@@ -1,6 +1,6 @@
 package com.serilum.stackrefill.util;
 
-import com.natamus.collective.functions.ConfigFunctions;
+import com.serilum.collective.functions.ConfigFunctions;
 import com.serilum.stackrefill.config.ConfigHandler;
 import net.minecraft.core.component.DataComponents;
 import net.minecraft.core.registries.BuiltInRegistries;

@@ -1,7 +1,7 @@
 package com.serilum.stackrefill;
 
-import com.natamus.collective.check.RegisterMod;
-import com.natamus.collective.check.ShouldLoadCheck;
+import com.serilum.collective.check.RegisterMod;
+import com.serilum.collective.check.ShouldLoadCheck;
 import com.serilum.stackrefill.forge.config.IntegrateForgeConfig;
 import com.serilum.stackrefill.forge.events.ForgeRefillEvent;
 import com.serilum.stackrefill.util.Reference;
